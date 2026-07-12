@@ -1,0 +1,9 @@
+gemma3-270m/
+logo-detailed-prompt/.git/
+adapter/checkpoint-*/
+adapter_smoke*/
+__pycache__/
+student_kit/__pycache__/
+*.pyc
+results_smoke_*.json
+
